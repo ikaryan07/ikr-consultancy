@@ -1,3 +1,5 @@
 name = "ikr-consultancy"
-compatibility_date = "2024-01-01"
-pages_build_output_dir = "."
+compatibility_date = "2026-05-25"
+
+[assets]
+directory = "."
