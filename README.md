@@ -24,14 +24,24 @@ python -m http.server 5500
 
 Then open <http://127.0.0.1:5500>.
 
-## Deploy
+## Deploy (Cloudflare Pages from GitHub)
 
-For the **production deploy to `ikrconsultancy.com.au`**, follow the
-step-by-step guide in [`DEPLOY.md`](./DEPLOY.md). It covers Cloudflare Pages
-hosting, VentraIP DNS, HTTPS, and Google Search Console in ~15 minutes.
-A Netlify fallback is included at the bottom of the guide.
+If the build **failed**, fix these settings in Cloudflare → your project →
+**Settings → Builds & deployments**:
 
-No build step required.
+| Setting | Value |
+| --- | --- |
+| Production branch | **`master`** (not `main`) |
+| Framework preset | **None** |
+| Build command | **`exit 0`** |
+| Build output directory | **leave blank** |
+
+Then **Deployments → Retry deployment**.
+
+This repo includes `wrangler.toml` so Cloudflare knows it's a static site
+with no build step.
+
+For the full domain + DNS guide, see [`DEPLOY.md`](./DEPLOY.md).
 
 ## Customising
 
