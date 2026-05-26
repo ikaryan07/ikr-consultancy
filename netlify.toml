@@ -1,0 +1,37 @@
+# Netlify config for ikrconsultancy.com.au
+# Only needed if you connect via Git. Safe to keep for drag-and-drop deploys.
+
+[build]
+  publish = "."
+
+# Sensible security + caching defaults
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+
+[[headers]]
+  for = "/styles.css"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/script.js"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/favicon.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Force the canonical hostname so SEO is clean
+[[redirects]]
+  from = "https://www.ikrconsultancy.com.au/*"
+  to = "https://ikrconsultancy.com.au/:splat"
+  status = 301
+  force = true
