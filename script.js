@@ -57,7 +57,7 @@ if ("IntersectionObserver" in window) {
    address is live — then submit once and click the activation
    link FormSubmit emails you (one-time setup).
 ------------------------------------------------------------ */
-const CONTACT_EMAIL = "ikaryan07@hotmail.com";
+const CONTACT_EMAIL = "ikrconsultancy1@gmail.com";
 const FORM_ENDPOINT = `https://formsubmit.co/ajax/${encodeURIComponent(CONTACT_EMAIL)}`;
 
 const form = document.getElementById("contactForm");

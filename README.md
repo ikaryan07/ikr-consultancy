@@ -45,7 +45,7 @@ For the full domain + DNS guide, see [`DEPLOY.md`](./DEPLOY.md).
 
 ## Customising
 
-- **Contact email / phone**: search for `ikaryan07@hotmail.com` and
+- **Contact email / phone**: search for `ikrconsultancy1@gmail.com` and
   `0477 271 098` / `tel:+61477271098` in `index.html`. Email is also
   defined once at the top of `script.js` as `CONTACT_EMAIL`.
 - **Colours**: change the brand tokens at the top of `styles.css`

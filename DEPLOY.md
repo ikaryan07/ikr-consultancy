@@ -67,7 +67,7 @@ Since your nameservers are already on Cloudflare:
 ## Step 4 — Activate contact form (1 min)
 
 1. Submit the contact form on the live site once
-2. Check **ikaryan07@hotmail.com** for FormSubmit activation email
+2. Check **ikrconsultancy1@gmail.com** for FormSubmit activation email
 3. Click **Activate**
 
 ---
